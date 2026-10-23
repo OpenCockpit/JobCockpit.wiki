@@ -10,7 +10,7 @@
 
 ## Installation
 
-Install the package `enigma2-plugin-systemplugins-jobcockpit` and restart Enigma2. It needs `enigma2-plugin-systemskins-fontcockpit` for the fonts, which is installed with it.
+Install the package `enigma2-plugin-systemplugins-jobcockpit` and restart Enigma2.
 
 Plugins that run jobs, such as the downloads of MediathekCockpit or the recordings of the timeshift in TimeshiftCockpit, use JobCockpit if it is installed. See their pages for what they do with it.
 
